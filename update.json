@@ -2,7 +2,7 @@
   "enabled": true,
   "version_code": 2,
   "version_name": "2.0",
-  "apk_url": "https://github.com/Luckycia404/KANGO-ANDROID-APP/releases/download/v2.0/app-arm64-v8a-release.apk",
+  "apk_url": "https://github.com/Luckycia404/KANGO-ANDROID-UPDATES/releases/download/v2.0/app-arm64-v8a-release.apk",
   "changelog": [
     "KANGO Android version 2.0",
     "Includes the latest Android runtime and automation fixes."
